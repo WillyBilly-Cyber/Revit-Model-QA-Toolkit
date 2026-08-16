@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+artifacts/
+
+# Local Revit SDK path override
+Directory.Build.user.props

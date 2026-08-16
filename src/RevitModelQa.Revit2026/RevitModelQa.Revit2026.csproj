@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>RevitModelQa.Revit2026</RootNamespace>
+    <RevitApiPath Condition="'$(RevitApiPath)' == ''">C:\Program Files\Autodesk\Revit 2026</RevitApiPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RevitModelQa.Core\RevitModelQa.Core.csproj" />
+    <Reference Include="RevitAPI" HintPath="$(RevitApiPath)\RevitAPI.dll" />
+    <Reference Include="RevitAPIUI" HintPath="$(RevitApiPath)\RevitAPIUI.dll" />
+  </ItemGroup>
+</Project>
